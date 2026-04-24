@@ -1,0 +1,5 @@
+Product_ID,Product name,Category,Stock,Reorder_Level,Price
+P001,Laptop,Electronics,15,10,50000
+P002,Keyboard,Electronics,17,20,3000
+P003,Mouse,Electronics,13,10,2000
+P004,CPU,Electronics,15,10,50000
